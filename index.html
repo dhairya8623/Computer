@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARIES COMPUTERS - High Performance Computers</title>
+    <!-- Use standard fonts matching the design -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for identical iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- MOBILE HEADER -->
+        <header class="mobile-header">
+            <div class="logo">ARIES COMPUTERS</div>
+            <button class="mobile-menu-toggle" id="mobileMenuBtn"><i class="fa-solid fa-bars"></i></button>
+        </header>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="logo">ARIES COMPUTERS</div>
+            <div class="version">Sales & Services</div>
+
+            <nav class="side-nav">
+                <a href="#home" class="nav-item active">
+                    <i class="fa-solid fa-house"></i>
+                    HOME
+                </a>
+                <a href="#battlestations" class="nav-item">
+                    <i class="fa-solid fa-server"></i>
+                    PRODUCT
+                </a>
+                <a href="#features" class="nav-item">
+                    <i class="fa-solid fa-rss"></i>
+                    NEWS
+                </a>
+                <a href="#contact" class="nav-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    CONTACT
+                </a>
+            </nav>
+
+            <a href="#" class="sidebar-owner footer-modal-link" data-modal="ownerModal">
+                <img src="assets/images/owner_avatar.png" alt="Owner Avatar" class="owner-avatar">
+                <div class="owner-info">
+                    <span class="owner-name">Appasaheb Khandekar</span>
+                    <span class="owner-title">Master Builder</span>
+                </div>
+            </a>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- SCROLL ANIMATION WRAPPER -->
+            <div class="hero-scroll-container" id="heroScrollContainer">
+
+                <div class="sticky-pc-wrapper">
+                    <img src="assets/images/hero_pc.png" alt="High Performance PC" class="hero-pc-sticky"
+                        id="heroPcSticky">
+                </div>
+
+                <!-- HERO SECTION -->
+                <section id="home" class="hero">
+                    <div class="hero-content">
+                        <div class="status-badge">PREMIUM CUSTOM PCS ACTIVAT: NEXT-GEN COMPUTING</div>
+                        <h1>High <br>Performance <br><span class="highlight-pink">Computers</span> & <br>Laptops</h1>
+                        <p>Engineered for the future. Pure power encased in premium materials and tempered glass.
+                            Designed for creators, gamers, and professionals.</p>
+                        <div class="hero-actions">
+                            <a href="#battlestations" class="btn btn-primary"
+                                style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">EXPLORE
+                                PRODUCTS</a>
+                            <a href="#contact" class="btn btn-outline"
+                                style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">ENQUIRE
+                                NOW</a>
+                        </div>
+                    </div>
+                    <!-- Mobile visible images inside the placeholders -->
+                    <div class="hero-image-wrapper placeholder">
+                        <img src="assets/images/hero_pc.png" class="mobile-hero-image" alt="Neon PC">
+                    </div>
+                </section>
+
+                <!-- HERO DETAILS SECTION -->
+                <section id="about" class="hero-details">
+                    <div class="details-layout">
+                        <!-- Left side space for the PC -->
+                        <div class="details-image-target">
+                            <!-- Image removed as requested by user -->
+                        </div>
+
+                        <!-- Right side is the content -->
+                        <div class="details-content-card">
+                            <div class="badge badge-elite"
+                                style="position: relative; top: 0; right: 0; display: inline-block; margin-bottom: 20px;">
+                                PREMIUM BUILD</div>
+                            <h2 class="section-title" style="margin-bottom: 20px; font-size: 32px;">Aries Apex Flagship
+                                Desktop</h2>
+                            <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 20px;">The ultimate
+                                culmination of design and engineering. Integrated liquid cooling, premium glass casing,
+                                and a carbon chassis. When second best isn't an option.</p>
+
+                            <div class="specs stacked">
+                                <div class="spec-item"><i class="fa-solid fa-microchip"></i> Intel i9-14900KS Xtreme
+                                </div>
+                                <div class="spec-item"><i class="fa-solid fa-memory"></i> NVIDIA RTX 4090 24GB</div>
+                                <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 128GB DDR5 8000MHz</div>
+                                <div class="spec-item"><i class="fa-solid fa-database"></i> 8TB Gen5 NVMe RAID</div>
+                            </div>
+
+                            <div class="price-action">
+                                <span class="price" style="font-size: 28px; font-weight: 900;">₹7,46,917</span>
+                                <button class="btn btn-primary">CONFIGURE</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- BATTLE_STATIONS SECTION -->
+            <section id="battlestations" class="shop-section">
+                <h2 class="section-title">PREMIUM SYSTEMS</h2>
+                <div class="section-controls">
+                    <button class="icon-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="icon-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">GAMING LAPTOP</div>
+                        <div class="product-img">
+                            <img src="assets/images/indian_laptop_gaming.png" alt="ASUS ROG Gaming Laptop">
+                        </div>
+                        <h3>ASUS ROG Gaming Laptop</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Intel Core i7 Extreme</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> NVIDIA GTX 670M</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 16GB DDR3 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 750GB HDD + 256GB SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹1,12,990</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="badge badge-mini">OFFICE TOWER</div>
+                        <div class="product-img">
+                            <img src="assets/images/eclipse_tower_pc.png" alt="Lenovo ThinkCentre M70t">
+                        </div>
+                        <h3>Lenovo ThinkCentre M70t</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Intel Core i5 12400</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> Intel UHD 730</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 8GB DDR4 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 512GB PCIe SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹44,500</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="badge badge-mini">OFFICE DESKTOP</div>
+                        <div class="product-img">
+                            <img src="assets/images/indian_pc_office.png" alt="Dell OptiPlex 9020 SFF">
+                        </div>
+                        <h3>Dell OptiPlex 9020 SFF</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Intel Core i7 4770</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> Intel HD Graphics 4600</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 16GB DDR3 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 512GB SATA SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹18,990</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">CUSTOM BUILT PC</div>
+                        <div class="product-img">
+                            <img src="assets/images/indian_pc_premium.png" alt="Custom Built Gaming PC">
+                        </div>
+                        <h3>Custom Built Gaming PC</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Intel Core i5 12400F</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> NVIDIA RTX 3060 Ti</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 16GB RGB DDR4 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 1TB NVMe Gen4 SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹68,500</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">GAMING DESKTOP</div>
+                        <div class="product-img">
+                            <img src="assets/images/neon_ignite_pc.png" alt="HP Pavilion Gaming Desktop">
+                        </div>
+                        <h3>HP Pavilion Gaming Desktop</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Ryzen 5 5600G</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> NVIDIA GTX 1650 4GB</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 16GB DDR4 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 512GB NVMe SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹52,990</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="badge badge-mini">GAMING LAPTOP</div>
+                        <div class="product-img">
+                            <img src="assets/images/premium_laptop_2.png" alt="Dell Alienware M17x">
+                        </div>
+                        <h3>Dell Alienware M17x</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Intel Core i7 2820QM</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> NVIDIA GTX 580M</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 16GB DDR3 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 1.5TB HDD + SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹1,45,000</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">ASSEMBLY [PREMIUM]</div>
+                        <div class="product-img">
+                            <img src="assets/images/indian_pc_premium.png" alt="Aries Custom Gaming Rig">
+                        </div>
+                        <h3>Aries Custom Gaming Rig</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> i9-14900K</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> RTX 4090 24GB</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 64GB DDR5 RGB</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 4TB NVMe SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹3,94,999</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">BUDGET DESKTOP</div>
+                        <div class="product-img">
+                            <img src="assets/images/indian_pc_budget.png" alt="Aries Everyday Assembled PC">
+                        </div>
+                        <h3>Aries Everyday Assembled PC</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Ryzen 3 3200G</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> Radeon Vega 8</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 8GB DDR4 RAM</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 256GB NVMe SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹21,500</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <div class="badge badge-mini">PROFESSIONAL</div>
+                        <div class="product-img">
+                            <img src="assets/images/indian_laptop_business.png" alt="Aries Enterprise Ultrabook">
+                        </div>
+                        <h3>Aries Enterprise Ultrabook</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> i7 1360P</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> Intel Iris Xe</div>
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 16GB LPDDR5</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 1TB NVMe SSD</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹89,990</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Product 10 (UPS) -->
+                    <div class="product-card">
+                        <div class="badge badge-portable">BACKUP POWER</div>
+                        <div class="product-img">
+                            <img src="assets/images/ups_unit.png" alt="Aries ProLine UPS">
+                        </div>
+                        <h3>Aries ProLine 1000VA UPS</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-bolt"></i> 1000VA / 600W</div>
+                            <div class="spec-item"><i class="fa-solid fa-battery-full"></i> 60 Min Backup</div>
+                            <div class="spec-item"><i class="fa-solid fa-plug"></i> 4 Universal Sockets</div>
+                            <div class="spec-item"><i class="fa-solid fa-shield-halved"></i> Surge Protection</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹4,290</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 (Printer) -->
+                    <div class="product-card">
+                        <div class="badge badge-mini">PERIPHERAL</div>
+                        <div class="product-img">
+                            <img src="assets/images/laser_printer.png" alt="Aries SwiftPrint M200">
+                        </div>
+                        <h3>Aries SwiftPrint M200 Laser</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-print"></i> Up to 22 ppm</div>
+                            <div class="spec-item"><i class="fa-solid fa-wifi"></i> Wireless & USB 2.0</div>
+                            <div class="spec-item"><i class="fa-solid fa-file-pdf"></i> All-in-One Function</div>
+                            <div class="spec-item"><i class="fa-solid fa-mobile-screen"></i> Smart App Support</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹12,499</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 12 (Graphics Card) -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">UPGRADE</div>
+                        <div class="product-img">
+                            <img src="assets/images/rtx_gpu.png" alt="NVIDIA RTX 4070 Super">
+                        </div>
+                        <h3>NVIDIA RTX 4070 Super 12GB</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-microchip"></i> Ada Lovelace Arch</div>
+                            <div class="spec-item"><i class="fa-solid fa-memory"></i> 12GB GDDR6X</div>
+                            <div class="spec-item"><i class="fa-solid fa-fan"></i> Triple Fan Cooling</div>
+                            <div class="spec-item"><i class="fa-solid fa-bolt"></i> DLSS 3.0 Support</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹65,000</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 13 (Hard Disk) -->
+                    <div class="product-card">
+                        <div class="badge badge-mini">STORAGE</div>
+                        <div class="product-img">
+                            <img src="assets/images/hard_drive.png" alt="Crucial 2TB Ext & NVMe Setup">
+                        </div>
+                        <h3>Crucial 2TB HDD + NVMe SSD</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-hard-drive"></i> 2TB High-Speed HDD</div>
+                            <div class="spec-item"><i class="fa-solid fa-database"></i> 1TB Gen4 NVMe</div>
+                            <div class="spec-item"><i class="fa-solid fa-gauge-high"></i> 5000 MB/s Read Speed</div>
+                            <div class="spec-item"><i class="fa-solid fa-shield"></i> Advanced Encryption</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹10,990</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 14 (Laptop Accessories) -->
+                    <div class="product-card">
+                        <div class="badge badge-portable">LAPTOP GEAR</div>
+                        <div class="product-img">
+                            <img src="assets/images/laptop_gear.png" alt="Aries Portability Kit">
+                        </div>
+                        <h3>Aries Portability Kit</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-computer-mouse"></i> Silent Wireless Mouse</div>
+                            <div class="spec-item"><i class="fa-solid fa-usb"></i> Type-C Multi-Hub</div>
+                            <div class="spec-item"><i class="fa-solid fa-suitcase"></i> Premium Vegan Sleeve</div>
+                            <div class="spec-item"><i class="fa-solid fa-layer-group"></i> Anti-Scratch Finish</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹2,850</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product 15 (Computer Accessories) -->
+                    <div class="product-card">
+                        <div class="badge badge-elite">PC GEAR</div>
+                        <div class="product-img">
+                            <img src="assets/images/pc_gear.png" alt="Aries eSports Gaming Bundle">
+                        </div>
+                        <h3>Aries eSports Gaming Bundle</h3>
+                        <div class="specs">
+                            <div class="spec-item"><i class="fa-solid fa-keyboard"></i> RGB Mechanical Keybd</div>
+                            <div class="spec-item"><i class="fa-solid fa-headphones"></i> 7.1 Surround Headset</div>
+                            <div class="spec-item"><i class="fa-solid fa-computer-mouse"></i> Precision Gaming Mouse</div>
+                            <div class="spec-item"><i class="fa-solid fa-lightbulb"></i> Aura Sync Compatible</div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">₹5,499</span>
+                            <a href="#" class="enquire-link">ENQUIRE NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FEATURES SECTION -->
+            <section id="features" class="features-section">
+                <div class="features-grid">
+                    <div class="feature-main">
+                        <div class="icon-large"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h2>COMPREHENSIVE<br>WARRANTY</h2>
+                        <p>Every machine comes with a 3-year comprehensive hardware warranty. We don't just build
+                            computers; we secure your investment with 24/7 technical support.</p>
+                        <div class="dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="feature-secondary top-right">
+                        <div class="icon-medium pink"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>EXPRESS DELIVERY</h3>
+                        <p>Fast and reliable shipping straight to your door.</p>
+                    </div>
+                    <div class="feature-secondary bottom-left">
+                        <div class="icon-medium yellow"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>EXPERT ASSEMBLY</h3>
+                        <p>Built by certified technicians.</p>
+                    </div>
+                    <div class="feature-secondary bottom-right">
+                        <div class="icon-medium cyan"><i class="fa-solid fa-headset"></i></div>
+                        <h3>24/7 SUPPORT</h3>
+                        <p>Live technical support available around the clock.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="contact-section">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <p>Ready to upgrade your setup? Contact us or visit our support hub. Our experts are standing by to
+                        help you build your perfect system.</p>
+
+                    <a href="#" class="contact-card" style="text-decoration: none; color: inherit; cursor: default;">
+                        <div class="icon-small"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <div class="label">Our Office</div>
+                            <div class="value"></div>
+                        </div>
+                    </a>
+                    <a href="mailto:aries.computer@rediffmail.com" class="contact-card"
+                        style="text-decoration: none; color: inherit;">
+                        <div class="icon-small cyan"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <div class="label">Email Us</div>
+                            <div class="value">aries.computer@rediffmail.com</div>
+                        </div>
+                    </a>
+                    <a href="tel:+919637482411" class="contact-card" style="text-decoration: none; color: inherit;">
+                        <div class="icon-small"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <div class="label">Call Us</div>
+                            <div class="value">+91 9637482411</div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contactForm">
+                        <div class="form-group full-width">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="Enter your email ID" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Mobile Number</label>
+                                <input type="tel" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Your Message</label>
+                            <textarea placeholder="Write your message here..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-outline-pink full-width">Send Message</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="main-footer">
+                <div class="footer-bottom">
+                    <div class="footer-links">
+                        <a href="#" class="footer-modal-link" data-modal="privacyModal">PRIVACY POLICY</a>
+                        <a href="#" class="footer-modal-link" data-modal="serviceModal">TERMS OF SERVICE</a>
+                        <a href="#" class="footer-modal-link" data-modal="neuralModal">HELP CENTER</a>
+                    </div>
+                    <div class="copyright">
+                        &copy; 2026 ARIES COMPUTERS. ALL RIGHTS RESERVED.
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </footer>
+
+        </main>
+
+        <!-- FLOATING WHATSAPP BTN -->
+        <a href="https://wa.me/919823750168" target="_blank" class="chat-btn whatsapp-btn"><i
+                class="fa-brands fa-whatsapp"></i></a>
+
+        <!-- Footer Popups -->
+        <div class="custom-modal-overlay" id="privacyModal">
+            <div class="custom-modal-card">
+                <button class="custom-modal-close"><i class="fa-solid fa-xmark"></i></button>
+                <h2>PRIVACY POLICY</h2>
+                <p>Your data is secured with industry-standard encryption. We do not sell your personal information to
+                    third parties. All tracking cookies are strictly managed.</p>
+            </div>
+        </div>
+
+        <div class="custom-modal-overlay" id="serviceModal">
+            <div class="custom-modal-card">
+                <button class="custom-modal-close"><i class="fa-solid fa-xmark"></i></button>
+                <h2>TERMS OF SERVICE</h2>
+                <p>By purchasing our hardware, you agree to local laws regarding electronics usage. Warranty covers
+                    standard hardware failures, but is void if improperly modified or tampered with.</p>
+            </div>
+        </div>
+
+        <div class="custom-modal-overlay" id="neuralModal">
+            <div class="custom-modal-card">
+                <button class="custom-modal-close"><i class="fa-solid fa-xmark"></i></button>
+                <h2>HELP CENTER</h2>
+                <p>Welcome to our Help Center. Here you can find comprehensive guides, manuals, and troubleshooting
+                    steps for all our custom PC builds.</p>
+            </div>
+        </div>
+
+        <!-- Owner Profile Modal -->
+        <div class="custom-modal-overlay" id="ownerModal">
+            <div class="custom-modal-card" style="max-width: 400px; padding: 40px;">
+                <button class="custom-modal-close"><i class="fa-solid fa-xmark"></i></button>
+                <img src="assets/images/owner_avatar.png" alt="Appasaheb Khandekar"
+                    style="width: 100px; height: 100px; border-radius: 50%; border: 3px solid var(--neon-cyan); margin-bottom: 20px; object-fit: cover; box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);">
+                <h2 style="margin-bottom: 5px;">Appasaheb Khandekar</h2>
+                <p
+                    style="color: var(--neon-pink); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 15px;">
+                    Founder & Master Builder</p>
+                <p style="text-align: center;">Passionate about crafting bleeding-edge custom PCs. Whether you need a
+                    starter rig or an ultra-enthusiast battle station, I'm here to organically build your dream machine
+                    right to your specs.</p>
+                <div class="owner-modal-buttons">
+                    <a href="tel:+919637482411" class="btn btn-primary" style="flex: 1; padding: 12px;"><i
+                            class="fa-solid fa-phone"></i> Call Now</a>
+                    <a href="https://wa.me/919823750168" class="btn btn-outline-pink" style="flex: 1; padding: 12px;"
+                        target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
